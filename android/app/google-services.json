@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365792691535",
+    "project_id": "rds-rwanda",
+    "storage_bucket": "rds-rwanda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365792691535:android:a383e3a2036285f9f6f13a",
+        "android_client_info": {
+          "package_name": "com.example.rds_platform"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4stCaVayPD6bYS2VLyiB1Smm9reiyGkw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
